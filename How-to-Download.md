@@ -1,4 +1,4 @@
-# How to Download
+# Ways to Download
 
 You can download this code in multiple ways!
 
